@@ -12,19 +12,26 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Chomba": {
                     price: 25000,
                     variants: [
-                        { size: "M", colorName: "Rosa", colorHex: "#D2A1B6" },
-                        { size: "L", colorName: "Celeste", colorHex: "#99D1DC" },
-                        { size: "XL", colorName: "Oliva", colorHex: "#AEAC9C" },
-                        { size: "XL", colorName: "Negro", colorHex: "#000000" },
-                        { size: "M", colorName: "Negro/Gris", colorGradient: ["#000000", "#808080"] },
-                        { size: "L", colorName: "Negro/Blanco", colorGradient: ["#000000", "#FFFFFF"] },
-                        { size: "XL", colorName: "Azul/Blanco", colorGradient: ["#000080", "#FFFFFF"] },
-                        { size: "XL", colorName: "Gris/Fuccia", colorGradient: ["#808080", "#FF00FF"] },
-                        { size: "XL", colorName: "Rojo", colorHex: "#FF0000" },
-                        { size: "XXL", colorName: "Pastel", colorHex: "#FADADD" },
-                        { size: "XXL", colorName: "Gris/Rojo", colorGradient: ["#808080", "#FF0000"] },
-                        { size: "XXL", colorName: "Azul", colorHex: "#000080" },
-                        { size: "XXL", colorName: "Negro", colorHex: "#000000" }
+                        { size: "S", colorName: "Verde", colorHex: "#228B22" },
+                        { size: "S", colorName: "Vino Tinto", colorHex: "#722F37" },
+                        { size: "S", colorName: "Rosa", colorHex: "#FFC0CB" },
+                        { size: "S", colorName: "Beige", colorHex: "#F5F5DC" },
+                        { size: "M", colorName: "Verde", colorHex: "#228B22" },
+                        { size: "M", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "M", colorName: "Gris", colorHex: "#808080" },
+                        { size: "M", colorName: "Beige", colorHex: "#F5F5DC" },
+                        { size: "L", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "L", colorName: "Blanco", colorHex: "#FFFFFF" },
+                        { size: "L", colorName: "Gris", colorHex: "#808080" },
+                        { size: "L", colorName: "Verde", colorHex: "#228B22" },
+                        { size: "L", colorName: "Beige", colorHex: "#F5F5DC" },
+                        { size: "XL", colorName: "Beige", colorHex: "#F5F5DC" },
+                        { size: "XL", colorName: "Verde", colorHex: "#228B22" },
+                        { size: "XL", colorName: "Gris", colorHex: "#808080" },
+                        { size: "XXL", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "XXL", colorName: "Blanco", colorHex: "#FFFFFF" },
+                        { size: "XXL", colorName: "Gris", colorHex: "#808080" },
+                        { size: "XXL", colorName: "Beige", colorHex: "#F5F5DC" }
                     ]
                 },
                 "Jean": {
@@ -41,15 +48,42 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 13,
-            title: "Estilo Mao",
+            id: 2,
+            title: "Camisa Mao Lino Manga Larga",
+            desc: "Frescura y elegancia natural. Camisa de lino con cuello mao y manga larga, ideal para looks sofisticados de verano.",
+            img: "img/camisa mao lino larga.png", 
+            category: "sofisticado",
+            gender: "hombre",
+            items: {
+                "Camisa Mao Lino": {
+                    price: 35000, 
+                    variants: [
+                        { size: "S", colorName: "Beige", colorHex: "#F5F5DC" },
+                        { size: "S", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "S", colorName: "Negra", colorHex: "#000000" },
+                        { size: "M", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "M", colorName: "Blanco", colorHex: "#FFFFFF" },
+                        { size: "M", colorName: "Beige", colorHex: "#F5F5DC" },
+                        { size: "L", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "L", colorName: "Beige", colorHex: "#F5F5DC" },
+                        { size: "XL", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "XL", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "XXL", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "XXL", colorName: "Beige", colorHex: "#F5F5DC" }
+                    ] 
+                }
+            }
+        },
+        {
+            id: 3,
+            title: "Camisa Mao Algodón Manga Larga",
             desc: "Sofisticación minimalista. Camisa mao de corte impecable combinada con un cinto de cuero negro esencial.",
             img: "img/camisa mao.jpg", 
             category: "sofisticado",
             gender: "hombre",
             items: {
                 "Camisa Mao": {
-                    price: 25000,
+                    price: 35000,
                     variants: [
                         { size: "L", colorName: "Azul Marino", colorHex: "#000080" },
                         { size: "L", colorName: "Negro", colorHex: "#000000" }
@@ -64,7 +98,78 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 2,
+            id: 4,
+            title: "Camisa Lino Manga Corta",
+            desc: "Máxima ventilación sin perder el estilo. Disponible en cuello mao y cuello cubano para días de mucho calor.",
+            img: "img/camisa lino corta.png", 
+            category: "fresco",
+            gender: "hombre",
+            items: {
+                "Camisa Cuello Mao": {
+                    price: 35000, 
+                    variants: [
+                        { size: "S", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "S", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "S", colorName: "Negra", colorHex: "#000000" },
+                        { size: "M", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "M", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "M", colorName: "Negra", colorHex: "#000000" },
+                        { size: "L", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "L", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "L", colorName: "Negra", colorHex: "#000000" },
+                        { size: "XL", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "XL", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "XL", colorName: "Negra", colorHex: "#000000" },
+                        { size: "XXL", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "XXL", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "XXL", colorName: "Negra", colorHex: "#000000" }
+                    ] 
+                },
+                "Camisa Cuello Cubano": {
+                    price: 35000, 
+                    variants: [
+                        { size: "S", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "S", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "S", colorName: "Negra", colorHex: "#000000" },
+                        { size: "M", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "M", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "M", colorName: "Negra", colorHex: "#000000" },
+                        { size: "L", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "L", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "L", colorName: "Negra", colorHex: "#000000" },
+                        { size: "XL", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "XL", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "XL", colorName: "Negra", colorHex: "#000000" },
+                        { size: "XXL", colorName: "Celeste", colorHex: "#87CEEB" },
+                        { size: "XXL", colorName: "Blanca", colorHex: "#FFFFFF" },
+                        { size: "XXL", colorName: "Negra", colorHex: "#000000" }
+                    ] 
+                }
+            }
+        },
+        {
+            id: 5,
+            title: "Remera Bordada Hombre",
+            desc: "Detalles que marcan la diferencia. Remera de algodón con bordado exclusivo en el pecho.",
+            img: "img/remera bordada hombre.png", 
+            category: "urbano",
+            gender: "hombre",
+            items: {
+                "Remera Bordada": {
+                    price: 20000, 
+                    variants: [
+                        { size: "S", colorName: "Negro", colorHex: "#000000" },
+                        { size: "M", colorName: "Negro", colorHex: "#000000" },
+                        { size: "L", colorName: "Blanco", colorHex: "#FFFFFF" },
+                        { size: "XL", colorName: "Blanco", colorHex: "#FFFFFF" },
+                        { size: "XXL", colorName: "Negro", colorHex: "#000000" },
+                        { size: "XXL", colorName: "Blanco", colorHex: "#FFFFFF" }
+                    ] 
+                }
+            }
+        },
+        {
+            id: 6,
             title: "Verano Waffle",
             desc: "Textura sofisticada para los días calurosos. Remera waffle de algodón respirable con short jean de corte relajado.",
             img: "img/wafle jean.png",
@@ -121,7 +226,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 3,
+            id: 7,
             title: "Tropical Vibes",
             desc: "Estilo fresco y relajado. Remera hawai y pantalón de vestir para ocasiones casuales.",
             img: "img/hawai short vestir.png",
@@ -159,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 4,
+            id: 8,
             title: "Deportivo Total",
             desc: "Rendimiento y estilo. Remera deportiva dry-fit con tecnología de secado rápido y short rústico de alta durabilidad.",
             img: "img/remera deportiva short rustico.png",
@@ -203,7 +308,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 5,
+            id: 9,
             title: "Básico Essential",
             desc: "Menos es más. Remera lisa de algodón premium con short waffle texturado. La combinación perfecta.",
             img: "img/remera lisa short wafle.png",
@@ -244,7 +349,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 6,
+            id: 10,
             title: "Urban Street",
             desc: "Estilo callejero con personalidad. Remera estampada de diseño exclusivo con pantalón waffle de corte moderno.",
             img: "img/remera estampada pantalon wafle.png",
@@ -279,7 +384,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 7,
+            id: 11,
             title: "Frescura Natural",
             desc: "Máxima comodidad para el verano. Musculosa de algodón suave con pantalón de lino liviano y transpirable.",
             img: "img/musculosa pantalon lino.png",
@@ -308,7 +413,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 15,
+            id: 12,
             title: "Jean Elastizado",
             desc: "Comodidad y estilo en un solo jean. Denim elastizado de corte moderno que se adapta a tu cuerpo.",
             img: "img/jean elastizado.jpg",
@@ -325,7 +430,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 8,
+            id: 13,
             title: "Vestido Elegante",
             desc: "Sofisticación en cada detalle. Vestido de corte favorecedor, ideal para ocasiones especiales o una salida con estilo.",
             img: "img/vestido.png",
@@ -351,7 +456,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 9,
+            id: 14,
             title: "Casual Morley",
             desc: "Suavidad y estilo. Remera Morley de tacto ultrasuave con short rústico de alta durabilidad. Comodidad total.",
             img: "img/remera morley short rustico.png",
@@ -387,7 +492,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 10,
+            id: 15,
             title: "Coordinado Waffle",
             desc: "Look completo con textura. Remera y short waffle en tonos combinados. Estilo sofisticado y moderno.",
             img: "img/remera wafle pantalon wafle.png",
@@ -443,7 +548,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 11,
+            id: 16,
             title: "Baby Tee Verano",
             desc: "Estilo juvenil y fresco. Baby tee ajustada con short de lino liviano. Perfecto para los días calurosos.",
             img: "img/baby tee short lino.png",
@@ -474,7 +579,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 12,
+            id: 17,
             title: "Remerón Oversize",
             desc: "Comodidad y estilo relajado. Remerón de algodón premium de corte amplio. Ideal para un look urbano despreocupado.",
             img: "img/remeron.png",
@@ -491,7 +596,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 14,
+            id: 18,
             title: "Musculosa Verano",
             desc: "Frescura y estilo en una sola prenda. Musculosa de mujer de talle único, ideal para los días calurosos.",
             img: "img/musculosa mujer.jpg",
@@ -512,7 +617,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         },
         {
-            id: 16,
+            id: 19,
             title: "Vestido de Playa",
             desc: "Elegancia playera. Vestido blanco de talle único, perfecto para la playa o una tarde de verano.",
             img: "img/vestido playa.jpg",
@@ -526,28 +631,47 @@ document.addEventListener('DOMContentLoaded', () => {
                     ]
                 }
             }
-        }
+        },
+        {
+            id: 20,
+            title: "Calza Mujer",
+            desc: "Comodidad y estilo para tus entrenamientos o días relajados. Calza de mujer en colores vibrantes.",
+            img: "img/calza mujer.png",
+            category: "training",
+            gender: "mujer",
+            items: {
+                "Calza": {
+                    price: 10000,
+                    variants: [
+                        { size: "M", colorName: "Marrón Claro", colorHex: "#D2B48C" },
+                        { size: "M", colorName: "Azul", colorHex: "#000080" },
+                        { size: "M", colorName: "Rojo", colorHex: "#FF0000" },
+                        { size: "M", colorName: "Pardo", colorHex: "#8B4513" }
+                    ]
+                }
+            }
+        },
     ];
 
     const combos = [
         {
-            id: 2,
+            id: 1,
             title: "Combo Waffle + Jean Elastizado",
             description: "Remera Waffle de hombre + Jean Elastizado. El look completo con un precio increíble.",
             items: [
-                { modelId: 2, itemName: "Remera Waffle", individualPrice: 18000 },
-                { modelId: 15, itemName: "Jean Elastizado", individualPrice: 35000 }
+                { modelId: 6, itemName: "Remera Waffle", individualPrice: 18000 },
+                { modelId: 12, itemName: "Jean Elastizado", individualPrice: 35000 }
             ],
             comboPrice: 28000,
             images: ["img/jean elastizado.jpg","img/jean elastizado mujer.jpg"]
         },
         {
-            id: 1,
+            id: 2,
             title: "Combo Waffle + Musculosa",
             description: "Remera Waffle de mujer + Musculosa de mujer. El dúo perfecto para el verano.",
             items: [
-                { modelId: 10, itemName: "Remera Waffle", individualPrice: 18000 },
-                { modelId: 14, itemName: "Musculosa", individualPrice: 13000 }
+                { modelId: 15, itemName: "Remera Waffle", individualPrice: 18000 },
+                { modelId: 18, itemName: "Musculosa", individualPrice: 13000 }
             ],
             comboPrice: 23000,
             images: ["img/remera wafle pantalon wafle.png", "img/musculosa mujer.jpg"]
@@ -1067,11 +1191,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (cart.length === 0) {
             cartItemsContainer.innerHTML = '<p style="text-align: center; color: #999; padding: 20px;">Tu consulta está vacía</p>';
             cartSubtotalEl.textContent = '$0';
-            cartShippingEl.textContent = '$0';
             cartTotalEl.textContent = '$0';
-            shippingMsgEl.innerHTML = '<p><i class="fas fa-truck"></i> Envío: $3.000 | <strong>Gratis</strong> en Posadas y Garupá por compras superiores a $60.000</p>';
-            shippingMsgEl.style.background = '#e8f5e9';
-            shippingMsgEl.style.color = '#2e7d32';
             return;
         }
 
@@ -1109,23 +1229,11 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }).join('');
 
-        const shippingCost = subtotal >= 60000 ? 0 : 3000;
-        const total = subtotal + shippingCost;
-
         cartSubtotalEl.textContent = `$${subtotal.toLocaleString()}`;
-        cartShippingEl.textContent = shippingCost === 0 ? 'Gratis' : `$${shippingCost.toLocaleString()}`;
-        cartTotalEl.textContent = `$${total.toLocaleString()}`;
+        cartShippingEl.parentElement.style.display = 'none'; 
+        cartTotalEl.textContent = `$${subtotal.toLocaleString()}`;
         
-        if (shippingCost === 0) {
-            shippingMsgEl.innerHTML = '<p><i class="fas fa-check-circle"></i> ¡Tenés <strong>Envío Gratis</strong>!</p>';
-            shippingMsgEl.style.background = '#e8f5e9';
-            shippingMsgEl.style.color = '#2e7d32';
-        } else {
-            const remaining = 60000 - subtotal;
-            shippingMsgEl.innerHTML = `<p><i class="fas fa-truck"></i> Envío: $3.000 | Te faltan <strong>$${remaining.toLocaleString()}</strong> para envío gratis</p>`;
-            shippingMsgEl.style.background = '#fff3e0';
-            shippingMsgEl.style.color = '#e65100';
-        }
+        shippingMsgEl.style.display = 'none';
 
         document.querySelectorAll('.cart-item-remove').forEach(btn => {
             btn.addEventListener('click', (e) => {
@@ -1168,12 +1276,7 @@ document.addEventListener('DOMContentLoaded', () => {
             counter++;
         });
 
-        const shippingCost = subtotal >= 60000 ? 0 : 3000;
-        const total = subtotal + shippingCost;
-
-        message += `💰 Subtotal: $${subtotal.toLocaleString()}\n`;
-        message += `🚚 Envío: ${shippingCost === 0 ? 'Gratis' : '$3.000'}\n`;
-        message += `✅ Total: $${total.toLocaleString()}`;
+        message += `✅ Total: $${subtotal.toLocaleString()}`;
 
         const waLink = `https://wa.me/5493764364659?text=${encodeURIComponent(message)}`;
         window.open(waLink, '_blank');
